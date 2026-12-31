@@ -1,0 +1,14 @@
+.gitignore
+LICENSE
+PUBLIC-FILES.txt
+README.md
+docs/Developer Guide.md
+docs/Development Plan.md
+docs/README.md
+docs/User Guide.md
+docs/index.md
+script/check-public.py
+templates/Lead.md
+templates/Task.md
+templates/Worker.md
+templates/Workspace.md

@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/PUBLIC-FILES.txt
+!/LICENSE
+!/README.md
+!/docs/
+!/docs/*.md
+!/templates/
+!/templates/*.md
+!/script/
+!/script/check-public.py
